@@ -11,12 +11,13 @@ This keeps our project packages separate from your main computer.
 ```bash
 python -m venv venv
 .\venv\Scripts\activate
+```
 
-2. Install Required Dependencies:
+**2. Install Required Dependencies:**
 pip install -r requirements.txt
 
-3. Run Data Generator 
+**3. Run Data Generator** 
 python scripts/fx_generator.py
 
-4. Run Data QA Auditor
+**4. Run Data QA Auditor**
 python scripts/data_qa.py
