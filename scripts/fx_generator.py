@@ -90,5 +90,5 @@ if __name__ == "__main__":
     final_df = pd.merge(exposures_df, rates_df, on=['valuation_date', 'currency'], how='left')
     
     # 4. Save to the processed folder
-    final_df.to_csv('../data/processed/final_synthetic_treasury_data.csv', index=False)
+    final_df.to_csv('data/processed/final_synthetic_treasury_data.csv', index=False)
     print("Dataset successfully generated and saved to data/processed/")
