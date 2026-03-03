@@ -14,10 +14,16 @@ python -m venv venv
 ```
 
 **2. Install Required Dependencies:**
+```bash
 pip install -r requirements.txt
+```
 
 **3. Run Data Generator** 
+```bash
 python scripts/fx_generator.py
+```
 
 **4. Run Data QA Auditor**
+```bash
 python scripts/data_qa.py
+```
