@@ -10,7 +10,7 @@ def plot_treasury_dashboard(
     start_date=None,
     end_date=None,
     figsize=(20, 16)
-) -> plt.figure.Figure:
+) -> plt.figure:
     """
     Advanced Treasury Risk Dashboard (8 Charts)
 
